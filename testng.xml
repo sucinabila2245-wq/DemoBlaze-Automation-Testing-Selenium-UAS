@@ -1,0 +1,31 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+
+<suite name="DemoBlaze Automation Testing Suite"
+       verbose="1"
+       parallel="false"
+       preserve-order="true">
+
+    <!-- ================= USER AUTHENTICATION ================= -->
+    <test name="User Authentication Test">
+        <classes>
+            <class name="com.praktikum.testing.otomation.UserRegistrattionTest"/>
+            <class name="com.praktikum.testing.otomation.UserLoginTest"/>
+        </classes>
+    </test>
+
+    <!-- ================= PRODUCT & CART ================= -->
+    <test name="Product and Shopping Cart Test">
+        <classes>
+            <class name="com.praktikum.testing.otomation.ProductDetailsTest"/>
+            <class name="com.praktikum.testing.otomation.ShoppingCartTest"/>
+        </classes>
+    </test>
+
+    <!-- ================= CHECKOUT PROCESS ================= -->
+    <test name="Checkout Process Test">
+        <classes>
+            <class name="com.praktikum.testing.otomation.CheckoutProcessTest"/>
+        </classes>
+    </test>
+
+</suite>
